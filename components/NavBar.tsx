@@ -18,7 +18,7 @@ const navClassName = `relative
 export default function NavBar(){
   return(
     <nav className="flex justify-between bg-black/10 backdrop-blur-md fixed top-0 left-0 w-full py-4 border-b border-slate-700 z-10">
-      <div className="ml-5">Icon</div>
+      <div className="ml-5"></div>
       <div className="flex justify-between max-w-100 flex-1">
         <Link href="#home" className={navClassName}>Home</Link>
         <Link href="#aboutMe" className={navClassName}>About Me</Link>
@@ -26,7 +26,7 @@ export default function NavBar(){
         <Link href="#projects" className={navClassName}>Projects</Link>
         <Link href="#contact" className={navClassName}>Contact</Link>
       </div>
-      <div className="mr-5">Dark</div>
+      <div className="mr-5"></div>
     </nav>
   )
 }

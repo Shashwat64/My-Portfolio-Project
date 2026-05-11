@@ -12,7 +12,7 @@ type ProjectInfo = {
 
 const projectInfos: ProjectInfo[] = [
   {
-    imagePath: "/images/tempProjectFile.jpg",
+    imagePath: "/images/jobTrackerPreview.png",
     title:"Job Tracker",
     description:"Full-stack job application tracker built with React, TypeScript, Node.js, and PostgreSQL. Track applications, upload resumes, and monitor your job search in one place",
     tags:["React","Typescript", "Express.js", "PostgresSQL"],
@@ -20,7 +20,7 @@ const projectInfos: ProjectInfo[] = [
     githubLink:"https://github.com/Shashwat64/Job-Tracker"
   },
   {
-    imagePath: "/images/tempProjectFile.jpg",
+    imagePath: "/images/portfolioPreview.png",
     title:"My Portfolio",
     description:"A performant portfolio website built with Next.js, featuring responsive design, reusable components, and modern UI practices.",
     tags:["Next.js", "React", "Tailwind", "Typescipt"],
@@ -28,7 +28,7 @@ const projectInfos: ProjectInfo[] = [
     githubLink:"https://github.com/Shashwat64/My-Portfolio-Project"
   },
   {
-    imagePath: "/images/tempProjectFile.jpg",
+    imagePath: "/images/cssGeneratorPreview.png",
     title:"CSS Generator",
     description:"CSS Generator is a developer tool that allows users to visually generate CSS properties such as border-radius, box-shadow, and flexbox layouts, with instant preview and one-click copy functionality. Built using React for a smooth and interactive experience.",
     tags:["React", "Javascript", "CSS", "HTML"],
@@ -48,7 +48,7 @@ const ProjectCard = ({ projectObj }: ProjectCardProps)  => (
       alt="Project preview"
       width={1200}
       height={800}
-      className="w-full h-auto rounded-lg"
+      className="w-full rounded-lg h-auto object-cover "
     />
 
     <h2 className="self-start text-xl my-4">{projectObj.title}</h2>
