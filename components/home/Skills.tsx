@@ -23,7 +23,7 @@ const SkillCards = ({ skillArr }: SkillCardsProps)=>(
 
 export default function Skills(){
   return(
-    <section className="w-full flex flex-col items-center mx-auto bg-bg-secondary py-30">
+    <section id="skills" className="w-full flex flex-col items-center mx-auto bg-bg-secondary py-30">
       <h2 className="w-2/3 text-4xl mb-8 font-bold">Skills</h2>
       <div className="flex w-2/3 justify-center gap-10">
         <div className="w-1/3 py-10 px-6 bg-bg-primary rounded-lg border border-border">

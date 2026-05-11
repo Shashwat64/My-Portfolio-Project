@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <>
       <NavBar/>
-      <main className="w-full mb-100">
+      <main className="w-full">
         <HeroSection/>
         <AboutMe/>
         <Skills/>

@@ -11,11 +11,11 @@ const AboutMeCard = ({title, details, emote}:AboutMeCardProps) =>(
   <div className="p-6 bg-gray-800 rounded-lg w-1/4 flex flex-col justify-between">
     {/* <p className="text-xl">{emote}</p> */}
     <div>
-      <h3 className="font-bold flex gap-2 items-center mb-2">
+      <h3 className="font-bold flex gap-2 items-center mb-2 h-12">
         <p className="text-xl">{emote}</p>
         {title}
       </h3>
-      <p className="text-sm">{details}</p>
+      <p className="text-sm ">{details}</p>
     </div>
   </div>
 )
@@ -45,7 +45,7 @@ const aboutMeCardDetails = [
 
 export default function AboutMe(){
   return(
-    <section className="w-full flex flex-col items-center mt-10 mx-auto bg-bg-primary py-30">
+    <section id="aboutMe" className="w-full flex flex-col items-center mt-10 mx-auto bg-bg-primary py-30">
       <h2 className="w-2/3  text-4xl mb-8 font-bold">About me</h2>
       <div className="flex w-2/3 justify-center gap-10">
         <p className="w-1/2 text-3xl">I am developer who loves building useful things.</p>
